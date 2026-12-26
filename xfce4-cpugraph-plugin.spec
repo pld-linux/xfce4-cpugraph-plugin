@@ -1,12 +1,12 @@
 Summary:	Displays a graph from your latest system load
 Summary(pl.UTF-8):	Wyświetlanie wykresu bieżącego obciążenia systemu
 Name:		xfce4-cpugraph-plugin
-Version:	1.3.0
+Version:	1.3.1
 Release:	1
 License:	BSD
 Group:		X11/Applications
 Source0:	https://archive.xfce.org/src/panel-plugins/xfce4-cpugraph-plugin/1.3/%{name}-%{version}.tar.xz
-# Source0-md5:	08594597c251da43fae297b325626001
+# Source0-md5:	950b9808be0ccdac22cca9340ddb92f1
 URL:		https://goodies.xfce.org/projects/panel-plugins/xfce4-cpugraph-plugin
 BuildRequires:	gettext-tools
 BuildRequires:	glib2-devel >= 1:2.50.0
@@ -66,7 +66,7 @@ rm -rf $RPM_BUILD_ROOT
 %files -f %{name}.lang
 %defattr(644,root,root,755)
 %doc AUTHORS NEWS README.md
-%attr(755,root,root) %{_libdir}/xfce4/panel/plugins/libcpugraph.so
+%{_libdir}/xfce4/panel/plugins/libcpugraph.so
 %{_datadir}/xfce4/panel/plugins/cpugraph.desktop
 %{_iconsdir}/hicolor/*/*/*.png
 %{_iconsdir}/hicolor/scalable/*/*.svg
